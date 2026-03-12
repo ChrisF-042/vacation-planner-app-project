@@ -12,7 +12,7 @@ import java.util.List;
 
 @Dao
 public interface ExcursionDAO {
-
+    // CRUD operations implemented using Room DAO methods for database interaction
     @Insert
     void insert(Excursion excursion);
 
