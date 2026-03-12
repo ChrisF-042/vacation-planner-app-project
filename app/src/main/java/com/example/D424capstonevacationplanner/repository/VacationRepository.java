@@ -1,0 +1,39 @@
+package com.example.D424capstonevacationplanner.repository;
+
+import android.content.Context;
+
+import com.example.D424capstonevacationplanner.dao.VacationDAO;
+import com.example.D424capstonevacationplanner.database.AppDatabase;
+import com.example.D424capstonevacationplanner.entities.Vacation;
+
+import java.util.List;
+
+public class VacationRepository {
+
+    private VacationDAO vacationDAO;
+
+    public VacationRepository(Context context) {
+        AppDatabase db = AppDatabase.getInstance(context);
+        vacationDAO = db.vacationDAO();
+    }
+
+    public void insert(Vacation vacation) {
+        vacationDAO.insert(vacation);
+    }
+
+    public void update(Vacation vacation) {
+        vacationDAO.update(vacation);
+    }
+
+    public void delete(Vacation vacation) {
+        vacationDAO.delete(vacation);
+    }
+
+    public List<Vacation> getAllVacations() {
+        return vacationDAO.getAllVacations();
+    }
+
+    public Vacation getVacationById(int id) {
+        return vacationDAO.getVacationById(id);
+    }
+}

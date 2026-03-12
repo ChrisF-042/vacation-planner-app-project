@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'com.example.d308vacationplanner'
+    namespace 'com.example.D424capstonevacationplanner'
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
