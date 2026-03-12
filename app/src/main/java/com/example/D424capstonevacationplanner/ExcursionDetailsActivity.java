@@ -132,7 +132,7 @@ public class ExcursionDetailsActivity extends AppCompatActivity {
             Date excursionDate = sdf.parse(date);
             Date vacationStart = sdf.parse(vacation.getStartDate());
             Date vacationEnd = sdf.parse(vacation.getEndDate());
-
+// Input validation: ensures excursions occur within vacation date range
             if (excursionDate.before(vacationStart) ||
                     excursionDate.after(vacationEnd)) {
 
