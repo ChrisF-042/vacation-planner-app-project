@@ -5,7 +5,7 @@ import androidx.room.Entity;
 import androidx.room.PrimaryKey;
 
 @Entity(tableName = "vacations")
-public class Vacation {
+public class Vacation extends TravelItem{
 
     @PrimaryKey(autoGenerate = true)
     private int vacationId;
@@ -38,4 +38,11 @@ public class Vacation {
 
     public String getEndDate() { return endDate; }
     public void setEndDate(String endDate) { this.endDate = endDate; }
+
+    // REQ B: Polymorphism - overriding method defined in TravelItem
+    @Override
+    public String getDetails() {
+        return "Vacation: " + title + " at " + hotel +
+                " from " + startDate + " to " + endDate;
+    }
 }

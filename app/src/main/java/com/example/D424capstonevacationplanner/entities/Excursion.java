@@ -6,7 +6,7 @@ import androidx.room.PrimaryKey;
 
 
 @Entity(tableName = "excursions")
-public class Excursion {
+public class Excursion extends TravelItem {
 
 
     // REQ B: Encapsulation: private fields with public getters/setters protect entity data
@@ -54,5 +54,11 @@ public class Excursion {
 
     public void setDate(String date) {
         this.date = date;
+    }
+
+    // REQ B: Polymorphism - subclass-specific implementation
+    @Override
+    public String getDetails() {
+        return "Excursion: " + title + " on " + date;
     }
 }
