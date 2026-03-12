@@ -3,9 +3,13 @@ package com.example.D424capstonevacationplanner.entities;
 import androidx.room.Entity;
 import androidx.room.PrimaryKey;
 
+
+
 @Entity(tableName = "excursions")
 public class Excursion {
 
+
+    // REQ B: Encapsulation: private fields with public getters/setters protect entity data
     @PrimaryKey(autoGenerate = true)
     private int excursionId;
 

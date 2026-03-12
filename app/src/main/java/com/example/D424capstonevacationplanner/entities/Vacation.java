@@ -10,6 +10,8 @@ public class Vacation {
     @PrimaryKey(autoGenerate = true)
     private int vacationId;
 
+
+    // REQ B: Encapsulation: private fields with public getters/setters protect entity data
     private String title;
     private String hotel;
     private String startDate;
