@@ -21,7 +21,8 @@ public interface VacationDAO {
 
     @Delete
     void delete(Vacation vacation);
-
+    // Security: Room ORM uses parameterized queries to prevent SQL injection
+    //and safely handle database interactions.
     @Query("SELECT * FROM vacations ORDER BY vacationId ASC")
     List<Vacation> getAllVacations();
 
