@@ -37,3 +37,5 @@ public class VacationRepository {
         return vacationDAO.getVacationById(id);
     }
 }
+
+// Scalable architecture: Repository pattern separates database logic from UI
