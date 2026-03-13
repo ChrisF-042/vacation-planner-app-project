@@ -45,6 +45,13 @@ tools:context=".VacationListActivity">
             android:layout_marginBottom="20dp"
             android:visibility="gone"/>
 
+        <!-- Search for vacations -->
+        <SearchView
+            android:id="@+id/searchVacations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:queryHint="Search Vacations"/>
+
 
         <!-- RecyclerView for vacations -->
         <androidx.recyclerview.widget.RecyclerView

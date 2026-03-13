@@ -2,9 +2,9 @@ package com.example.D424capstonevacationplanner;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
+import android.widget.SearchView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -14,12 +14,16 @@ import com.example.D424capstonevacationplanner.entities.Vacation;
 import com.example.D424capstonevacationplanner.repository.VacationRepository;
 import com.example.D424capstonevacationplanner.ui.VacationAdapter;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class VacationListActivity extends AppCompatActivity {
 
     private VacationRepository repository;
     private TextView emptyStateText;
+
+    private List<Vacation> vacationList;
+    private VacationAdapter adapter;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -33,17 +37,15 @@ public class VacationListActivity extends AppCompatActivity {
         RecyclerView recyclerView = findViewById(R.id.vacationRecyclerView);
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
 
-        List<Vacation> vacations = repository.getAllVacations();
-        if (vacations.isEmpty()) {
+        vacationList = repository.getAllVacations();
 
-            emptyStateText.setVisibility(View.VISIBLE);
-
+        if (vacationList.isEmpty()) {
+            emptyStateText.setVisibility(TextView.VISIBLE);
         } else {
-
-            emptyStateText.setVisibility(View.GONE);
+            emptyStateText.setVisibility(TextView.GONE);
         }
 
-        VacationAdapter adapter = new VacationAdapter(vacations);
+        adapter = new VacationAdapter(vacationList);
         recyclerView.setAdapter(adapter);
 
         Button addButton = findViewById(R.id.addVacationButton);
@@ -53,18 +55,40 @@ public class VacationListActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        SearchView searchView = findViewById(R.id.searchVacations);
 
+        searchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
+
+            @Override
+            public boolean onQueryTextSubmit(String query) {
+                return false;
+            }
+
+            @Override
+            public boolean onQueryTextChange(String newText) {
+
+                List<Vacation> filteredList = new ArrayList<>();
+
+                for (Vacation vacation : vacationList) {
+
+                    if (vacation.getTitle().toLowerCase().contains(newText.toLowerCase())) {
+                        filteredList.add(vacation);
+                    }
+
+                }
+
+                adapter.setVacations(filteredList);
+
+                return true;
+            }
+        });
     }
+
     @Override
     protected void onResume() {
         super.onResume();
 
-        RecyclerView recyclerView = findViewById(R.id.vacationRecyclerView);
-
-        List<Vacation> vacations = repository.getAllVacations();
-        VacationAdapter adapter = new VacationAdapter(vacations);
-
-        recyclerView.setAdapter(adapter);
+        vacationList = repository.getAllVacations();
+        adapter.setVacations(vacationList);
     }
-
 }

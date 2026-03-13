@@ -19,6 +19,13 @@ public class VacationAdapter extends RecyclerView.Adapter<VacationAdapter.Vacati
 
     private List<Vacation> vacationList;
 
+    // Allows updating RecyclerView data (used by search feature)
+    public void setVacations(List<Vacation> vacations) {
+        this.vacationList = vacations;
+        notifyDataSetChanged();
+    }
+
+
     public VacationAdapter(List<Vacation> vacationList) {
         this.vacationList = vacationList;
     }
@@ -48,9 +55,8 @@ public class VacationAdapter extends RecyclerView.Adapter<VacationAdapter.Vacati
 
     @Override
     public int getItemCount() {
-        return vacationList.size();
+        return vacationList == null ? 0 : vacationList.size();
     }
-
     static class VacationViewHolder extends RecyclerView.ViewHolder {
 
         TextView title;
