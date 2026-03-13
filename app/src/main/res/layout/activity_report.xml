@@ -1,22 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <ScrollView
-        android:layout_width="wrap_content"
+    <Button
+        android:id="@+id/exportButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Export CSV"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"/>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
         android:layout_height="match_parent">
 
-        <TextView
-            android:id="@+id/reportText"
+        <ScrollView
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textSize="16sp"
-            android:padding="16dp"
-            android:fontFamily="monospace"
-            android:scrollHorizontally="true"/>
+            android:layout_height="match_parent">
 
-    </ScrollView>
+            <TextView
+                android:id="@+id/reportText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:fontFamily="monospace"
+                android:scrollHorizontally="true"/>
 
-</HorizontalScrollView>
+        </ScrollView>
+
+    </HorizontalScrollView>
+
+</LinearLayout>
