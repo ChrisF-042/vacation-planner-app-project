@@ -3,7 +3,9 @@ package com.example.D424capstonevacationplanner.repository;
 import android.content.Context;
 
 import com.example.D424capstonevacationplanner.dao.VacationDAO;
+import com.example.D424capstonevacationplanner.dao.ExcursionDAO;
 import com.example.D424capstonevacationplanner.database.AppDatabase;
+import com.example.D424capstonevacationplanner.entities.Excursion;
 import com.example.D424capstonevacationplanner.entities.Vacation;
 
 import java.util.List;
@@ -11,10 +13,13 @@ import java.util.List;
 public class VacationRepository {
 
     private VacationDAO vacationDAO;
+    private ExcursionDAO excursionDAO;
 
     public VacationRepository(Context context) {
         AppDatabase db = AppDatabase.getInstance(context);
+
         vacationDAO = db.vacationDAO();
+        excursionDAO = db.excursionDAO();
     }
 
     public void insert(Vacation vacation) {
@@ -33,9 +38,12 @@ public class VacationRepository {
         return vacationDAO.getAllVacations();
     }
 
+    public List<Excursion> getAllExcursions() {
+        return excursionDAO.getAllExcursions();
+    }
+
     public Vacation getVacationById(int id) {
         return vacationDAO.getVacationById(id);
     }
 }
-
 // Scalable architecture: Repository pattern separates database logic from UI

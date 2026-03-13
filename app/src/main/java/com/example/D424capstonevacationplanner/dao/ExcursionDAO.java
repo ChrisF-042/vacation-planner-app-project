@@ -28,4 +28,7 @@ public interface ExcursionDAO {
 
     @Query("SELECT * FROM excursions WHERE excursionId = :id")
     Excursion getExcursionById(int id);
+
+    @Query("SELECT * FROM excursions")
+    List<Excursion> getAllExcursions();
 }

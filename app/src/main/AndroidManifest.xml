@@ -18,6 +18,7 @@
         <activity
             android:name=".VacationDetailsActivity"
             android:exported="false" />
+        <activity android:name=".ReportActivity" />
         <activity
             android:name=".VacationListActivity"
             android:exported="true">

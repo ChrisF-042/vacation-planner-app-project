@@ -55,6 +55,19 @@ public class VacationListActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        Button reportButton = findViewById(R.id.reportButton);
+
+        reportButton.setOnClickListener(v -> {
+
+            Intent intent = new Intent(
+                    VacationListActivity.this,
+                    ReportActivity.class
+            );
+
+            startActivity(intent);
+
+        });
+
         SearchView searchView = findViewById(R.id.searchVacations);
 
         searchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
