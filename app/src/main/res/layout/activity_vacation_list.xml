@@ -12,7 +12,7 @@ tools:context=".VacationListActivity">
         android:layout_width="300dp"
         android:layout_height="300dp"
         android:src="@drawable/airplane"
-        android:alpha="0.08"
+        android:alpha="0.03"
         android:layout_gravity="center"
         android:contentDescription="Plane background"/>
 
@@ -28,10 +28,15 @@ tools:context=".VacationListActivity">
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Vacation Planner"
-            android:textSize="32sp"
+            android:textSize="42sp"
             android:textStyle="bold"
             android:layout_gravity="center"
             android:layout_marginTop="40dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#EEEEEE"/>
 
         <!-- Empty State text -->
         <TextView
@@ -50,7 +55,12 @@ tools:context=".VacationListActivity">
             android:id="@+id/searchVacations"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:queryHint="Search Vacations"/>
+            android:layout_margin="16dp"
+            android:queryHint="Search vacations..."
+            android:iconifiedByDefault="false"
+            android:background="@drawable/search_background"
+            android:padding="8dp"
+            android:elevation="2dp"/>
 
 
         <!-- RecyclerView for vacations -->
@@ -58,7 +68,8 @@ tools:context=".VacationListActivity">
             android:id="@+id/vacationRecyclerView"
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:layout_weight="1"/>
+            android:layout_weight="1"
+            android:layout_marginTop="12dp"/>
 
         <!-- Add Vacation Button -->
         <Button
@@ -74,7 +85,8 @@ tools:context=".VacationListActivity">
             android:id="@+id/reportButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Generate Report"/>
+            android:text="Generate Report"
+            android:backgroundTint="#bec5f3"/>
 
     </LinearLayout>
 
