@@ -45,4 +45,6 @@ public class Vacation extends TravelItem{
         return "Vacation: " + title + " at " + hotel +
                 " from " + startDate + " to " + endDate;
     }
+
+
 }

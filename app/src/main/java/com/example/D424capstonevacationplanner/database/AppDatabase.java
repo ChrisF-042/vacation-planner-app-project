@@ -11,6 +11,9 @@ import com.example.D424capstonevacationplanner.dao.VacationDAO;
 import com.example.D424capstonevacationplanner.entities.Excursion;
 import com.example.D424capstonevacationplanner.entities.Vacation;
 
+
+// REQ B: Database schema defined using Room ORM with Vacation and Excursion entities.
+// Provides scalable relational data storage for CRUD operations.
 @Database(entities = {Vacation.class, Excursion.class}, version = 3)
 public abstract class AppDatabase extends RoomDatabase {
 

@@ -61,4 +61,6 @@ public class Excursion extends TravelItem {
     public String getDetails() {
         return "Excursion: " + title + " on " + date;
     }
+
+
 }

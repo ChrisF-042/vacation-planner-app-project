@@ -32,3 +32,4 @@ public interface ExcursionDAO {
     @Query("SELECT * FROM excursions")
     List<Excursion> getAllExcursions();
 }
+

@@ -29,3 +29,5 @@ public interface VacationDAO {
     @Query("SELECT * FROM vacations WHERE vacationID = :id")
     Vacation getVacationById(int id);
 }
+
+
