@@ -159,10 +159,22 @@ public class VacationDetailsActivity extends AppCompatActivity {
 
     private void saveVacation() {
 
-        String title = titleEditText.getText().toString();
-        String hotel = hotelEditText.getText().toString();
-        String startDate = startDateEditText.getText().toString();
-        String endDate = endDateEditText.getText().toString();
+        // REQ B: Security - input sanitization and validation to prevent malformed or malicious user input
+        String title = titleEditText.getText().toString().trim();
+        String hotel = hotelEditText.getText().toString().trim();
+        String startDate = startDateEditText.getText().toString().trim();
+        String endDate = endDateEditText.getText().toString().trim();
+
+        // Prevent extremely long inputs
+        if (title.length() > 50) {
+            Toast.makeText(this, "Title too long (max 50 characters)", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        if (hotel.length() > 50) {
+            Toast.makeText(this, "Hotel name too long (max 50 characters)", Toast.LENGTH_SHORT).show();
+            return;
+        }
 
         if (title.isEmpty() || hotel.isEmpty() || startDate.isEmpty() || endDate.isEmpty()) {
             Toast.makeText(this, "All fields required", Toast.LENGTH_SHORT).show();
