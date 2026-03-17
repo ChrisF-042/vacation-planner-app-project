@@ -103,5 +103,6 @@ public class VacationListActivity extends AppCompatActivity {
 
         vacationList = repository.getAllVacations();
         adapter.setVacations(vacationList);
+        emptyStateText.setVisibility(vacationList.isEmpty() ? TextView.VISIBLE : TextView.GONE);
     }
 }
