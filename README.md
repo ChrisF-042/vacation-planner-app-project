@@ -1,29 +1,132 @@
-<strong>**DO NOT DISTRIBUTE OR PUBLICLY POST SOLUTIONS TO THESE LABS. MAKE ALL FORKS OF THIS REPOSITORY WITH SOLUTION CODE PRIVATE. PLEASE REFER TO THE STUDENT CODE OF CONDUCT AND ETHICAL EXPECTATIONS FOR COLLEGE OF INFORMATION TECHNOLOGY STUDENTS FOR SPECIFICS. **</strong>
+# Vacation Planner Mobile App
 
-# WESTERN GOVERNORS UNIVERSITY 
-## D424 – SOFTWARE ENGINEERING CAPSTONE
-Welcome to Software Engineering Capstone! This is an opportunity for students to develop full stack software engineering documentation and applications. They will execute documentation, unit testing, revision of software applications, and deploy software applications with scripts and containers on a cloud platform.
+A full-stack Android application that allows users to create, manage, and organize vacations and excursions with built-in search, reporting, and data export features.
 
-FOR SPECIFIC TASK INSTRUCTIONS AND REQUIREMENTS FOR THIS ASSESSMENT, PLEASE REFER TO THE COURSE PAGE.
-BASIC INSTRUCTIONS
-For this assessment, you will deploy your developed full stack software product to a web service of your choice.
+---
+
+## Overview
+
+The Vacation Planner app helps users efficiently track travel plans by providing a structured way to store vacation details and associated excursions. The application focuses on usability, data organization, and real-world functionality.
+
+---
+
+## Features
+
+- Create, edit, and delete vacation records  
+- Real-time search with dynamic filtering  
+- Manage excursions linked to specific vacations  
+- Generate reports with structured data  
+- Export data as CSV files  
+- Share vacation details via device apps  
+- Input validation for data integrity
+- Date-based push notifications for vacations and excursions  
+
+---
+
+## 🛠 Tech Stack
+
+- **Language:** Java  
+- **Framework:** Android SDK  
+- **Database:** Room (SQLite)  
+- **Architecture:** Repository Pattern (separation of concerns)  
+- **Build Tool:** Gradle  
+- **Version Control:** GitLab → GitHub  
+- **Deployment:** GitHub Pages (APK distribution)  
+
+---
+
+## Key Concepts Demonstrated
+
+- Object-Oriented Programming (OOP)  
+  - Inheritance  
+  - Polymorphism  
+  - Encapsulation  
+
+- Full CRUD Operations  
+- Local Database Management  
+- Input Validation & Error Handling  
+- Scalable Application Architecture  
+
+---
+
+## Installation
+
+1. Visit the deployed app page:  
+   👉 https://chrisf-042.github.io/vacation-planner-app/  
+
+2. Download the APK file  
+
+3. Enable **"Install from Unknown Sources"** on your Android device  
+
+4. Open the APK file and install  
+
+---
+
+## Screenshots
+
+Home Page with Search (empty)
+
+<img width="381" height="845" alt="UG 3" src="https://github.com/user-attachments/assets/5a92561c-2d18-4fc9-8c89-c6c53cd54bdf" />
 
 
-## SUPPLEMENTAL RESOURCES  
-1.	How to clone a project to IntelliJ using Git?
 
-> Ensure that you have Git installed on your system and that IntelliJ is installed using [Toolbox](https://www.jetbrains.com/toolbox-app/). Make sure that you are using version 2022.3.2. Once this has been confirmed, click the clone button and use the 'IntelliJ IDEA (HTTPS)' button. This will open IntelliJ with a prompt to clone the proejct. Save it in a safe location for the directory and press clone. IntelliJ will prompt you for your credentials. Enter in your WGU Credentials and the project will be cloned onto your local machine.  
+Vacation Add Screen
 
-2. How to create a branch and start Development?
+<img width="384" height="845" alt="UG 4" src="https://github.com/user-attachments/assets/5effd27f-5286-4ceb-8369-93d8a8ed0456" />
 
-- GitLab method
-> Press the '+' button located near your branch name. In the dropdown list, press the 'New branch' button. This will allow you to create a name for your branch. Once the branch has been named, you can select 'Create Branch' to push the branch to your repository.
 
-- IntelliJ method
-> In IntelliJ, Go to the 'Git' button on the top toolbar. Select the new branch option and create a name for the branch. Make sure checkout branch is selected and press create. You can now add a commit message and push the new branch to the local repo.
+Home Page with Search (populated)
 
-## SUPPORT
-If you need additional support, please navigate to the course page and reach out to your course instructor.
+<img width="383" height="842" alt="UG 5" src="https://github.com/user-attachments/assets/29507cd2-7b85-4a5d-ac36-bb9c3d37bd3c" />
 
-## FUTURE USE
-Take this opportunity to create or add to a simple resume portfolio to highlight and showcase your work for future use in career search, experience, and education!
+
+Generating Report
+
+<img width="384" height="843" alt="UG 11" src="https://github.com/user-attachments/assets/27c77c5b-7640-44bf-b78f-9137f02a33c3" />
+
+
+Exporting as CSV
+
+<img width="383" height="844" alt="UG 13" src="https://github.com/user-attachments/assets/1951d264-17e6-4616-9fd7-aa9744e7c722" />
+
+
+---
+
+## Testing
+
+- Unit testing implemented using **JUnit**  
+- Validates critical logic such as date constraints  
+- Ensures reliability of vacation scheduling functionality  
+
+---
+
+## Deployment
+
+The application is deployed using **GitHub Pages**, allowing users to download the APK through a public URL. This provides a lightweight and accessible distribution method without requiring app store publication.
+
+---
+
+## Links
+
+- 🌐 Deployed Application:  
+  https://chrisf-042.github.io/vacation-planner-app/  
+
+---
+
+## What This Project Demonstrates
+
+This project showcases the ability to:
+
+- Design and develop a full-stack mobile application  
+- Implement scalable architecture patterns  
+- Work with relational databases in a mobile environment  
+- Apply software engineering best practices  
+- Deploy and distribute an application through cloud hosting  
+
+---
+
+## Author
+
+**Christian Ford**  
+- GitHub: https://github.com/ChrisF-042 
+- Email: Christianford042@gmail.com  
